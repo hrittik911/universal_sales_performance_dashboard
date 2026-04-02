@@ -1,0 +1,58 @@
+.field-selector {
+  background: white;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  flex-wrap: wrap;
+}
+
+.field-selector label {
+  font-weight: 600;
+  color: #333;
+}
+
+.field-select {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #f8f9ff;
+  color: #333;
+  transition: all 0.3s ease;
+  min-width: 150px;
+}
+
+.field-select:hover {
+  border-color: #667eea;
+}
+
+.field-select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.field-hint {
+  font-size: 0.85rem;
+  color: #999;
+  margin: 0;
+  flex: 1;
+  min-width: 200px;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .field-selector {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .field-hint {
+    text-align: left;
+  }
+}

@@ -1,0 +1,13 @@
+.chart-error {
+  padding: 2rem;
+  background-color: #ffebee;
+  border: 1px solid #ef5350;
+  border-radius: 8px;
+  color: #c62828;
+  text-align: center;
+  font-weight: 500;
+}
+
+.chart {
+  width: 100%;
+}
